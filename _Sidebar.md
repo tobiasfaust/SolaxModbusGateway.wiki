@@ -1,4 +1,5 @@
 1. [Überblick](Home)
 1. Konfiguration
     - [build the Sketch](Sketch-bauen)
-    - [configuration](configuration)
+    - [basis configuration](basis-configuration)
+    - [modbus configuration](modbus-configuration)

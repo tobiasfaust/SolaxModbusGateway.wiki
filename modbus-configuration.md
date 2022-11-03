@@ -1,6 +1,6 @@
 [[images/Solax_MobusConfig.png]]
 
-|Name Library| URL|
+|Option| Description|
 |:---|:---|
 |Solax Modbus ClientID (in hex) (Default: 01)|ClientID of your Solax Inverter, please check settings at your solax inverter |
 |Modbus Baudrate (Default: 19200)|Modbus Baudrate of your Solax inverter, please check settings at your solax inverter|

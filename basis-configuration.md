@@ -1,6 +1,6 @@
 [[images/Solax_BasisConfig.png]]
 
-|Name Library| URL|
+|Option| Description|
 |:---|:---|
 |Device Name|Name of Device, used also in MQTT Topic| 	
 |MQTT Server IP|IP of MQTT Server|

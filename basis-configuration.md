@@ -1,4 +1,4 @@
-[[images/Solax_Konfig.png]]
+[[images/Solax_BasisConfig.png]]
 
 |Name Library| URL|
 |:---|:---|

@@ -1,4 +1,4 @@
-[[images/Solax_ModbusConfig.png]]
+[[images/Solax_MobusConfig.png]]
 
 |Name Library| URL|
 |:---|:---|

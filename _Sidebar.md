@@ -3,6 +3,6 @@
     - [build the Sketch](Sketch-build)
     - [basis configuration](configuration-basis)
     - [modbus configuration](configuration-modbus)
-    - [modbus item configuration](configuration-modusitems)
+    - [modbus item configuration](configuration-modbusitems)
 1. Internals
     - [configure modbus register](configuration-register)

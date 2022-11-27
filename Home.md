@@ -31,6 +31,4 @@ Response: 01 03 .....
 [[images/Solax_Status.png]]
 
 
-There is also a page with all configured livedata items available. This page is refreshing every 5 seconds.
-
-[[images/Solax_LiveData.png]]
+There is also a page with all configured livedata items available. This page is refreshing every 5 seconds. Please check Modbus Item Configuration page.

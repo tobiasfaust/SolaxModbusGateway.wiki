@@ -1,4 +1,4 @@
-[[images/Solax_MobusItemConfig.png]]
+[[images/Solax_ModbusItemConfig.png]]
 
 On this page you are able to activate or deactivate all modbus items that you need. 
 For example, if you don´t use pv string 2, you should disable all items whose belong to pv string 2 because live data of those are 0 anytime.

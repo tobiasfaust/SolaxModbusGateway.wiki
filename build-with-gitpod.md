@@ -4,7 +4,7 @@ https://www.gitpod.io/docs/configure/user-settings/browser-extension
 
 After that, you will see a new button on this repository page:
 
-[[images/compile-with-gitpod.png]]
+[[images/compile_with_gitpod.png]]
 
 Just click on it. Repository will autmatically download, libraries installed and after compilation you will find the firmware.bin under path .pio
 

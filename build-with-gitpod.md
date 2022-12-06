@@ -1,4 +1,4 @@
-The easiest way to build the sketch is via gitpod. Just download the gitpod extension from gitpod homepage:
+The easiest way to build the sketch is via gitpod. Just download the gitpod extension for your Browser from gitpod homepage:
 
 https://www.gitpod.io/docs/configure/user-settings/browser-extension
 

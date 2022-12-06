@@ -53,9 +53,9 @@ This section describes the available items of Livedata.
 |Option| Example |Description|
 |:---|:---|:---|
 |position| [67, 68] | byte position in inverter answer|
-|name| Input Energy Charge Today | internal unique name, this name is a port of mqtt topic name too|
-|realname| InputEnergyChargeToday | a pretty writable name|
-|datatype| float | need to convert from byte to target value|
+|name| Input Energy Charge Today | internal <b>unique</b> name, this name is a part of mqtt topic name too|
+|realname| InputEnergyChargeToday | a pretty writable name in webgui|
+|datatype| float | need to convert from byte to target value. Possible datatypes: string, integer, float|
 |factor| 0.1 | need to get the right value too|
 |unit| kWh| only for showing in webgui|
 

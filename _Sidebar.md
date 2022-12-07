@@ -1,4 +1,6 @@
 1. [Overview](Home)
+1. Schematic
+    - [wiring the hardware](wiring-the-circuit)
 1. Configuration
     - [basis configuration](configuration-basis)
     - [modbus configuration](configuration-modbus)

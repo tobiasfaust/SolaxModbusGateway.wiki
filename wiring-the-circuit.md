@@ -11,7 +11,7 @@ GND  ->  GND
 
 Most of ESP32 have a crosswiring of RX/TX already implemented, so you only need to connect RX with RX and TX with TX. If it doesn´t work properly, try to exchange both. 
 
-Its sufficient to connect the Solax Inverter by 2 wires at COM (-> Solax X1) Connector. See into the manual if you are using another Inverter.
+Its sufficient to connect the Solax Inverter by 2 wires at COM (-> Solax X1) Connector. You can use a standard NetworkCable and cut it at one end. 
 
 <pre>
 RS485    Inverter
@@ -19,3 +19,5 @@ RS485    Inverter
   A   ->  Pin 4
   B   ->  Pin 5
 </pre> 
+
+See into the manual if you are using another Inverter.

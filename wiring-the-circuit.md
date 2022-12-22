@@ -1,6 +1,6 @@
 To connect the inverter to the ESP32, you have to use a breakout board to adapt the RS485 interface of the inverter to serial interface of the ESP.  
 
-Please note: Basis for this article came from [Tasmota wiki](https://tasmota.github.io/docs/SolaX-X1/#breakout-board-inverter), thanks for that authors. 
+Please note: Basis for this article came from [Tasmota wiki](https://tasmota.github.io/docs/SolaX-X1/#breakout-board-inverter), thanks for those authors. 
 
 ## Breakout boards
 There are many RS485-to-TTL modules, aka breakout boards, available. They may work or not. You should have attention on the operation voltage. The ESP-devices work with 3 volts. Because of that be careful experimenting with 5 volts. In the best case nothing works. In the worst case it will destroy your ESP or breakout board. Here are two examples of tested breakout boards. Recommended is a board with a SP3485 chip, because it is designed for operating at 3 volts.

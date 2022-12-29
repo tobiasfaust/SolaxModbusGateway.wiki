@@ -60,6 +60,3 @@ This section describes the available items of Livedata.
 |unit| kWh| only for showing in webgui|
 
 
-<code>
-
-</code>

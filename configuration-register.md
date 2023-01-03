@@ -92,7 +92,7 @@ you can use vscode with platformio or as the simplest way [gitpod](build-with-gi
 
 On page "Raw Data" you will find the latest answer from your Inverter for your reference or to calculate new items.
 
-[[images/solax_RawData.png]]
+[[images/Solax_RawData.png]]
 
 ### Example
 Growatt Inverter, live data, GridFrequency at position 37, datatype: uint16  

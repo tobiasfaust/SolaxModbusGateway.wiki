@@ -9,8 +9,7 @@ This section describes the behaviour of modbus protocoll of selected inverter
 
 |Option| Example |Description|
 |:---|:---|:---|
-|RequestLiveData | <pre>[["#ClientID", "0x04", "0x00", "0x00", "0x00", "0x77"],
-["#ClientID", "0x04", "0x00", "0x78", "0x00", "0x77"]]</pre>| The Request message for Live Data. See hints below.|
+|RequestLiveData | <pre>[["#ClientID", "0x04", "0x00", "0x00", "0x00", "0x77"],<br>["#ClientID", "0x04", "0x00", "0x78", "0x00", "0x77"]]</pre>| The Request message for Live Data. See hints below.|
 |RequestIdData |<pre>["#ClientID", "0x03", "0x00", "0x00", "0x00", "0x14"]</pre> | Same as RequestLiveData, but only one Request are implemented|
 |LiveDataFunctionPos |1 |At this position the function code is expect |
 |LiveDataFunctionCode |0x04 | This Code indicates livedata in byte string |

@@ -65,6 +65,7 @@ This section describes the available items of Livedata.
 # suggested way to find out new items for your inverter
 
 ## find out configuration and Request data
+
 1. load test sketch "test_RS485_Solax_ESP32.ino in Arduino IDE
 1. Study your inverter modbus protocoll documentation carfully
    1. find out the first right "RequestLiveData" Request hex string without CRC at the end
@@ -88,6 +89,10 @@ you can use vscode with platformio or as the simplest way [gitpod](build-with-gi
 1. please keep in mind, the first 3 hex are headers, don`t count it while comparing it with your documentation
 
 **If you have a full working new or enhanced section, please contact me by creating a new issue in github to add this in my repo for sharing this to all**
+
+On page "Raw Data" you will find the latest answer from your Inverter for your reference or to calculate new items.
+
+[[images/solax_RawData.png]]
 
 ### Example
 Growatt Inverter, live data, GridFrequency at position 37, datatype: uint16  

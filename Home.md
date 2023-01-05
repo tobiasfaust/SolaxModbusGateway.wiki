@@ -11,7 +11,7 @@ Direkt Communication wit [OpenWB](https://openwb.de) is implemented.
 
 ### Supported Solar Inverter
 Basically, all Inverters with Modbus RS485 RTU communication. 
-Currently the following INverters are are with thier special registers integrated:
+Currently the following Inverters are with thier special registers integrated:
 * Solax Hybrid X1 G4 Series
 * Growatt SPH
 

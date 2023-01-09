@@ -10,5 +10,6 @@
 1. Compiling firmware
     - [easy autobuild with GitPod](build-with-gitpod)
     - [manual build the Sketch](Sketch-build)
-1. Internals
+1. Advanced stuff
     - [configure modbus register](configuration-register)
+    - [add a new inverter or new items](adding-new-inverters-or-items.md)

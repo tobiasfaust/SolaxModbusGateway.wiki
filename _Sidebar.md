@@ -12,4 +12,4 @@
     - [manual build the Sketch](Sketch-build)
 1. Advanced stuff
     - [configure modbus register](configuration-register)
-    - [add a new inverter or new items](adding-new-inverters-or-items.md)
+    - [add a new inverter or new items](adding-new-inverters-or-items)

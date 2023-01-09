@@ -1,4 +1,4 @@
-The whole modbus protocol can be configure by register.h. It´s implemented by json.
+The whole modbus protocol can be configure by register.h. It´s implemented by json. please check this [here](/blob/master/src/register.h)
 
 The first Level are the inverter type. 
 The second Level are "configuration" and "data".
@@ -60,58 +60,3 @@ This section describes the available items of Livedata.
 |factor| 0.1 | O |need to get the right value too|
 |unit| kWh| O |only for showing in webgui|
 |openwbtopic|openWB/set/houseBattery/W| O | send out the value twice with this additional topic. Activated if item is set as.active (-> page [Item Config](configuration-modbusitems))|
-
-
-# suggested way to find out new items for your inverter
-
-## find out configuration and Request data
-
-1. load test sketch "test_RS485_Solax_ESP32.ino in Arduino IDE
-1. Study your inverter modbus protocoll documentation carfully
-   1. find out the first right "RequestLiveData" Request hex string without CRC at the end
-   1. replace Hex String in the Sketch at "byte request[] =" with yours
-1. flash the sketch on your ESP
-1. now you should get back a sucessfully answer with a long hex string
-
-
-## preparing
-you can use vscode with platformio or as the simplest way [gitpod](build-with-gitpod)
-
-1. create a new section in JSON (->register.h), maybe use "Solax-X1" as template
-1. replace data in "config" section with your Request-Hex-Strings (see above) and the other parameters in the config section 
-1. your can leave some data items in "data" section as template
-1. verify the whole JSON at [jsonlint.com](https://www.jsonlint.com)
-1. flash the sketch on your ESP and monitor serial output. Please don´t forget to switch debugmode at least to 4
-
-## find out live data
-1. In WebGUI, page Raw Data, you should see the same hex-String output as in your example sketch
-1. find our right data positions of your preferred values according your inverter modbus protocoll documentation
-1. please keep in mind, the first 3 hex are headers, don`t count it while comparing it with your documentation
-
-**If you have a full working new or enhanced section, please contact me by creating a new issue in github to add this in my repo for sharing this to all**
-
-On page "Raw Data" you will find the latest answer from your Inverter for your reference or to calculate new items.
-
-[[images/Solax_RawData.png]]
-
-### Example
-Growatt Inverter, live data, GridFrequency at position 37, datatype: uint16  
-1. uint16 means 2 Bytes
-1. (position) 37 x 2 (byte) = (position) 74
-1. (position) 74 + 3 (byte header)) = (position) 77
-1. look in Rawdata at position 77 and 78
-1. you will find like this: 0x14 and 0x84
-1. Please use [bin-dez-hex-umrechner.de](https://bin-dez-hex-umrechner.de/)
-1. 0x14, 0x84 = (hex) 1484 = (decimal) 4996
-1. in documentation, factor is 0.1Hz
-1. 4996 = 49,96Hz
-1. add this as new item in section "livedata"
-<pre>
-{
-"position": [77, 78],
-"name": "GridFrequency",
-"realname": "Grid Frequency",
-"datatype": "float",
-"factor": 0.01,
-"unit": "Hz"
-},</pre>

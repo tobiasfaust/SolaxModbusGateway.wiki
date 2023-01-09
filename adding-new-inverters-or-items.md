@@ -1,4 +1,3 @@
-
 # suggested way to create a new Inverter out figure out new items for your inverter
 
 The best way is, if you get some responsedata  with one of the existing Invertertypes (Solax-X1 or Growatt-SPH or something else). Its not important to get correct items, its important to get a positive response with any data.  

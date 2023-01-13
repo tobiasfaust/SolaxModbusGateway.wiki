@@ -36,8 +36,12 @@ Most of ESP32 have a crosswiring of RX/TX already implemented, so you only need 
 
 ## Breakout board ⬌ Inverter
 
-The RS485 interface is a 2-wire-connection. The wires are called A+ and B-. The big advantage of the interface is, beside of needing only two wires, that it can reach a length up to 1200 meters. The inverter has a RJ45-jack (at Solax X1 it´s called "COM"), where the interface is accessible. Its sufficient to connect the Solax Inverter by 2 wires at COM (-> Solax X1) Connector. You can use a standard NetworkCable and cut it at one end. 
+The RS485 interface is a 2-wire-connection. The wires are called A+ and B-. The big advantage of the interface is, beside of needing only two wires, that it can reach a length up to 1200 meters. The inverter should has a modbus jack connection port where the interface is accessible. Its sufficient to connect the Inverter by 2 wires at specified Modbus Jack connector. You can use a standard NetworkCable and cut it at one end.   
 
+In many cases two wires are enough to keep it working without errors. When your environment has electrical interferences or your cable is quiet long, you should use a third wire to establish a common signal reference. This wire has to be connected to the Ground pins.
+
+### Solax-X1 G4 Inverter
+at Solax-X1 Version G4 Inverter the RJ45-jack connection port is called "COM", you can use this schematic
 <pre>
 RS485    Inverter
 -----------------
@@ -45,7 +49,5 @@ RS485    Inverter
   B   ->  Pin 5
   G   ->  Pin 6 (Ground is optional)
 </pre> 
-
-In many cases two wires are enough to keep it working without errors. When your environment has electrical interferences or your cable is quiet long, you should use a third wire to establish a common signal reference. This wire has to be connected to the Ground pins.
 
 See into the manual if you are using another Inverter.

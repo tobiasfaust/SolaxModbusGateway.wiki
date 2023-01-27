@@ -12,7 +12,7 @@ The HW-0519 breakout board does not need a separate RTS-pin, because it automati
 [[images/HW-0519_Breakout.jpg]]
 
 ## Board HW-97
-This board is a standard TTL zu RS485 MOdule with MAX485. It runs per default with 5VDC, but it works with 3.3VDC too 
+This board is a standard TTL zu RS485 Module with MAX485. It runs per default with 5VDC, but it works with 3.3VDC too. It is a halfdublex Board and has 2 separates RTS-pins (DI/RO) which have to connect together to 1 RTS-Pin.
 
 [[images/RS485-TTL-MAX485CSA.jpg]]
 

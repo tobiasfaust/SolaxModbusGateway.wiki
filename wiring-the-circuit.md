@@ -11,31 +11,32 @@ The HW-0519 breakout board does not need a separate RTS-pin, because it automati
 
 [[images/HW-0519_Breakout.jpg]]
 
-## Board SP3485
+## Board HW-97
+This board is a standard TTL zu RS485 MOdule with MAX485. It runs per default with 5VDC, but it works with 3.3VDC too 
 
-The SP3485 breakout board is specially made to work with only 3 volts. It has a separate RTS-pin and works with a voltage from 3 to 5 volts.  
-**A RTS Pin will support in future release, please use the Board HW-0519**
+[[images/RS485-TTL-MAX485CSA.jpg]]
+
+## Board SP3485
+The SP3485 breakout board is specially made to work with only 3 volts. It is a halfdublex Board and has a separate RTS-pin. It works with a voltage from 3 to 5 volts.  
 
 [[images/SP3485_Breakout.jpg]]
 
 ## ESP ⬌ breakout board
-
-The schematic is very simple. Just connect the ESP32 with RS-485 TTL Adapter by RX/TX 2. Its important that you are using HardwareSerial **2** GPIO´s.
+The schematic is very simple. Just connect the ESP32 with RS-485 TTL Adapter by RX/TX 2. Its important that you are using HardwareSerial **1** or **2** GPIO´s.
 
 <pre>
-ESP32   RS485
-------------
-RX2  ->  RX
-TX2  ->  TX
-GND  ->  GND
-3V3  ->  VCC
-RTS  ->  RTS (optional)
+ESP32   HW-0519     HW-97     SP3485
+--------------------------------------
+D16  ->  RX     -> RO      -> TX
+D17  ->  TX     -> DI      -> RX
+GND  ->  GND    -> GND     -> GND
+3V3  ->  VCC    -> VCC     -> VCC
+D5              -> DE+RE   -> RTS
 </pre>
 
 Most of ESP32 have a crosswiring of RX/TX already implemented, so you only need to connect RX with RX and TX with TX. If it doesn´t work properly, try to exchange both. 
 
 ## Breakout board ⬌ Inverter
-
 The RS485 interface is a 2-wire-connection. The wires are called A+ and B-. The big advantage of the interface is, beside of needing only two wires, that it can reach a length up to 1200 meters. The inverter has a RJ45-jack (at Solax X1 it´s called "COM"), where the interface is accessible. Its sufficient to connect the Solax Inverter by 2 wires at COM (-> Solax X1) Connector. You can use a standard NetworkCable and cut it at one end. 
 
 <pre>

@@ -14,6 +14,7 @@ Basically, all Inverters with Modbus RS485 RTU communication.
 Currently the following Inverters are with thier special registers integrated:
 * Solax Hybrid X1
 * Solax Hybrid X3 
+* Solax MIC
 * Growatt SPH
 
 If your Solar Inverter is not listed, feel free to add the special register simply, please check th [wiki page](configuration-register) or contact me by opening a [new issue](https://github.com/tobiasfaust/SolaxModbusGateway/issues) in github.

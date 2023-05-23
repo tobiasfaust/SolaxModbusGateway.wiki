@@ -59,5 +59,5 @@ This section describes the available items of Livedata.
 |datatype| float | M |need to convert from byte to target value. Possible datatypes: string, integer, float|
 |factor| 0.1 | O |need to get the right value too|
 |unit| kWh| O |only for showing in webgui|
-|mapping| [[0,"WaitMode"],[1,"NormalMode"],[3."FaultMode"]]|O|a mapping to exchange a specific value with a static string |
+|mapping| <pre>[[0,"WaitMode"],[1,"NormalMode"],[3."FaultMode"]]</pre> |O|a mapping to exchange a specific value with a static string |
 |openwbtopic|openWB/set/houseBattery/W| O | send out the value twice with this additional topic. Is active automaticly if item is set as active (-> page [Item Config](configuration-modbusitems))|

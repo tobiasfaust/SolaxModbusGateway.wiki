@@ -16,6 +16,7 @@ Currently the following Inverters are with thier special registers integrated:
 * Solax Hybrid X3 
 * Solax MIC
 * Growatt SPH
+* Sofar-KTL Solarmax-SGA
 
 If your Solar Inverter is not listed, feel free to add the special register simply, please check th [wiki page](configuration-register) or contact me by opening a [new issue](https://github.com/tobiasfaust/SolaxModbusGateway/issues) in github.
 

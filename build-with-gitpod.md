@@ -8,6 +8,9 @@ After that, you will see a new button on this repository page:
 
 Just click on it. Repository will autmatically download, libraries installed and after compilation you will find the firmware.bin under path .pio
 
+If you need a recompilation, maybe you have been changing code, please type in the command 
+`platformio run`
+
 [[images/gitpod_firmware_path.png]]
 
 Just download the files:

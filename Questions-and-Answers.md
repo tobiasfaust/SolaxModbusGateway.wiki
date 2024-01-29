@@ -11,5 +11,5 @@ The first Modbus RS-485 enabled firmware in both Inverters are ARM 1.37. So plea
 Please try one of the supported models. Many Inverters are using the same protocol or parts of it. Feel free to open a new issue here to get support
 
 ### How to show serial output for debugging
-Please install the program "hterm". It exists for windows and linux. Start it and configure it like this screenhot:
+Please install the program "hterm". It exists for windows and linux. Start it and configure it like this screenhot. The output granulariry depends on the LogLevel/Debugmode setting (see [Configuration Basics](configuration-basis.md))
 [[images/hterm.png]]

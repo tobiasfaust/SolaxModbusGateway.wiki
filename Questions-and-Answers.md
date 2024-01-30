@@ -16,3 +16,13 @@ Please install the program [hterm](https://www.der-hammer.info/pages/terminal.ht
 Inverter -- Modbus --> ESP <-- USB -- Laptop
 </pre>
 [[images/hterm.png]]
+
+### After flashing the ESP, my custom settings are resetted
+**only relevant up from version 3.2.0.**<p/>
+if you flash your ESP via "ESP Download Tool" like described at page [gitpod](build-with-gitpod) inclusive the littlefs.bin, all custom settings are resetted. If you need them, please save them by using the page "Files".<br>
+You have no problem if you use the web-based updater.
+
+### After update the web-frontend doesn´t work correctly
+**only relevant up from version 3.2.0.**<p/>
+if you did your update process via web updater or via the "ESP Dowload Tool" without littlefs.bin, please redo the update via "ESP Download-Tool" inclusive "littlefs.bin" like described at [gitpod page](build-with-gitpod).<br>
+It might be happened that the new Firmware has taken changes in web-files too.

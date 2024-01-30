@@ -1,5 +1,5 @@
 ### How can I compile my own firmware?
-Please look at wiki page regarding "gitpod". In your gitpod WebUI you are able to change code (if needed) and recompile it by command `platformio run`. 
+Please look at wiki page regarding [gitpod](build-with-gitpod). In your gitpod WebUI you are able to change code (if needed) and recompile it by command `platformio run`. 
 
 ### My Inverter sends no data or not all expected data
 Please update your Inverter with the newest firmware. You have to enable modbus protocoll and check Modbus-ID and Baudrate at your Inverter .

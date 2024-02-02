@@ -60,5 +60,5 @@ This section describes the available items of Livedata.
 |factor| 0.1 | O |need to get the right value too|
 |valueAdd | -100 | O | to add or sub a static value, (value * \<factor\>) + \<valueAdd\> |
 |unit| kWh| O |only for showing in webgui|
-|mapping| <pre>[[0,"WaitMode"],[1,"NormalMode"],[3."FaultMode"]]</pre> |O|a mapping to exchange a specific value with a static string |
+|mapping| <pre>[[0,"WaitMode"],[1,"NormalMode"],[3,"FaultMode"]]</pre> |O|a mapping to exchange a specific value with a static string |
 |openwbtopic|openWB/set/houseBattery/W| O | send out the value twice with this additional topic. Is active automaticly if item is set as active (-> page [Item Config](configuration-modbusitems))|

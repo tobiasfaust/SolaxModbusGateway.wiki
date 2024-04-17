@@ -16,11 +16,11 @@ If this way was successful, please jump to chapter "find out live data". Otherwi
 ## preparing for a new unknown inverter
 you can use vscode with platformio or as the simplest way [gitpod](build-with-gitpod)
 
-1. create a new section in JSON (->register.h), maybe use "Solax-X1" as template
+1. create a new json file locally, maybe use "Solax-X1.json" as template (page "handlefiles")
 1. replace data in "config" section with your Request-Hex-Strings (see above) and the other parameters in the config section 
 1. your can leave some data items in "data" section as template
-1. verify the whole JSON at [jsonlint.com](https://www.jsonlint.com)
-1. flash the sketch on your ESP and monitor serial output. Please don´t forget to switch debugmode at least to 4
+1. verify the whole json at [jsonlint.com](https://www.jsonlint.com)
+1. upload the new file at "handlefiles" page, reboot once, select the new inverter at "modbu" page and monitor serial output. Please don´t forget to switch debugmode at least to 4
 
 [[images/Solax_RawData.png]]
 

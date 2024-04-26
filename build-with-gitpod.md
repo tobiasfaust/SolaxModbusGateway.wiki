@@ -35,7 +35,7 @@ Just click on "start" and enjoy.
 
 Maybe you want to upload it by hand:
 
-<code>esptool.py -p COM6 -b 921600 --before default_reset --after hard_reset --chip esp32 write_flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x8000 partitions.bin 0x1000 bootloader.bin 0x00010000 firmware.bin 0x00290000 littlefs.bin
+<code>esptool.py -p COM6 -b 921600 --before default_reset --after hard_reset --chip esp32 write_flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x8000 partitions.bin 0x1000 bootloader.bin 0x00010000 firmware.bin 0x00350000 littlefs.bin
 </code>
 
 

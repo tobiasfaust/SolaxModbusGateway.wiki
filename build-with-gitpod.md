@@ -26,7 +26,7 @@ Download the ESP32 Flash download tools from Espressif official website and extr
 
 https://www.espressif.com/en/support/download/other-tools
 
-Start flash_download_tool.exe and configure it like that:
+Start flash_download_tool.exe select your ESP32 model and workmode "develop" and configure it like that:
 
 [[images/esp32_flashtool.png]]
 

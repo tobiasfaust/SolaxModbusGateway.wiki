@@ -26,3 +26,9 @@ You have no problem if you use the web-based updater.
 **only relevant up from version 3.2.0.**<p/>
 if you did your update process via web updater or via the "ESP Dowload Tool" without littlefs.bin, please redo the update via "ESP Download-Tool" inclusive "littlefs.bin" like described at [gitpod page](build-with-gitpod).<br>
 It might be happened that the new Firmware has taken changes in web-files too.
+
+### I get incorrect data periodically with my Deye inverter
+at first, please use the BMS Port instead of COM Port. The COM Port is very buggy and many datasets will be cut off randomly. In case you really cannot use the BMS Port (I cannot imagine why), please ensure to enable the length check option at modbus page. This option will filter out wrong datasets.
+
+### I get no data or log output says "invalid data"
+please disable CRC- and length Check option at modbus page for testing purposes. It can be possible, your Inverter calculates a different Checksum. If you get now values, enable only length check option.

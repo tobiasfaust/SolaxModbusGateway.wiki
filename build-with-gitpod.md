@@ -13,7 +13,7 @@ If you need a recompilation, maybe you have been changing code, please type in t
 
 [[images/gitpod_firmware_path.png]]
 
-Just download the files:
+Just download the needed files, please select your used ESP Architecture:
 * firmware.bin
 * partitions.bin
 * bootloader.bin

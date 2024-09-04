@@ -32,3 +32,6 @@ at first, please use the BMS Port instead of COM Port. The COM Port is very bugg
 
 ### I get no data or log output says "invalid data"
 please disable CRC- and length Check option at modbus page for testing purposes. It can be possible, your Inverter calculates a different Checksum. If you get now values, enable only length check option.
+
+### my ESP ModbusGateway disappear randomly and it is not accessible over wifi
+it is not a normal behaviour. For logging purposes please use a transparent bridge to make available the serial output via wifi (https://github.com/jeelabs/esp-link). Using the webserial version of this ModbusGateway wont help if wifi is lost ;)

@@ -1,4 +1,4 @@
-The whole modbus protocol can be configure by register.h. It´s implemented by json. please check this [here](/blob/master/src/register.h)
+The whole modbus protocol can be configure by appropriate json file at /data/regs/.
 
 The first Level are the inverter type. 
 The second Level are "configuration" and "data".
@@ -11,20 +11,10 @@ This section describes the behaviour of modbus protocoll of selected inverter
 |:---|:---|:---|
 |RequestLiveData | <pre>[["#ClientID", "0x04", "0x00", "0x00", "0x00", "0x77"],<br>["#ClientID", "0x04", "0x00", "0x78", "0x00", "0x77"]]</pre>| The Request message for Live Data. See hints below.|
 |RequestIdData |<pre>["#ClientID", "0x03", "0x00", "0x00", "0x00", "0x14"]</pre> | Same as RequestLiveData, but only one Request are implemented|
-|LiveDataFunctionPos |1 |At this position the function code is expect |
-|LiveDataFunctionCode |0x04 | This Code indicates livedata in byte string |
-|IDDataFunctionPos |1 |At this position the function code is expect |
-|IdDataFunctionCode |0x03 |This Code indicates IDdata in byte string |
-|LiveDataStartsAtPos |3 |At this position livedata bytes start |
-|IdDataStartsAtPos |3 |At this position IDdata bytes start |
 |LiveDataErrorPos |1 | At this position the error code is expect if Live Data was requested|
 |LiveDataErrorCode |0x83 | This code indicates an error of requeted Live data|
 |IdDataErrorPos |1 | At this position the error code is expect if ID Data was requested|
 |IdDataErrorCode |0x84 | This code indicates an error of requested ID Data|
-|LiveDataSuccessPos |1 | At this position the success code is expect if Live Data was requested|
-|LiveDataSuccessCode |0x03 |This code indicates a successful response of Live Data |
-|IdDataSuccessPos |1 |At this position the success code is expect if ID Data was requested |
-|IdDataSuccessCode |0x04 |This code indicates a successful response of ID Data |
 
 
 ### Hints for request messages of live data
@@ -36,7 +26,7 @@ If you want to add new items or change something it´s recommend to enable at le
 
 ### process to get available inverters from json
 there is a process implemented to get all avaialbe inverters from json. So a random item is picked up to get the json small.
-The selected item is: IdDataStartsAtPos. So please don´t change this name. Otherwise the Inverter selection list don´t work properly.
+The selected item is: ClientIdPos. So please don´t change this name. Otherwise the Inverter selection list don´t work properly.
 
 ## Items Data Level
 
@@ -48,7 +38,8 @@ The configured name "InverterSN" is showing at status webgiu page. Please don´t
 ### Live Data
 This section describes the available items of Livedata.
 
-### config in register.h
+### config in register json file
+multiple inverter configs are supported in one file.
 
 |Option| Example |Mandantory / Optional|Description|
 |:---|:---|:--:|:---|

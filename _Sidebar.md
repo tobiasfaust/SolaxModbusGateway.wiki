@@ -14,4 +14,5 @@
 1. Advanced stuff
     - [configure modbus register](configuration-register)
     - [add a new inverter or new items](adding-new-inverters-or-items)
+    - [Advanced logging](advanced-logging)
 1. [Questions and Answers](Questions-and-Answers)

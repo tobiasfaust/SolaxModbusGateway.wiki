@@ -3,6 +3,7 @@
     - [wiring the hardware](wiring-the-circuit)
 1. Start it
     - [Start and Integration into your WLAN](start-and-integration-into-locale-wifi)
+    - [Using wired ethernet instead of WiFi](using-wired-ethernet)
 1. Configuration
     - [basis configuration](configuration-basis)
     - [modbus configuration](configuration-modbus)

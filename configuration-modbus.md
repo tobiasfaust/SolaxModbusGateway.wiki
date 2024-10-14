@@ -10,4 +10,10 @@
 |Interval for Datatransmission in sec (Default: 5)|measure and transmit each x second your live data|
 |Interval for ID Datatransmission in sec (Default: 3600)|measure and transmit each x second the ID data of your Solar Inverter|
 |Select Inverter Type (Default: Solax X1)|Select Solax-X1 or Solax-X3|
-|Enable OpenWB Compatibility| If enabled, all activated items with a configured openWB mqtt topic ([register.h](configuration-register)) will send out too|
+|enable/disable reading inverter relays| enable this to activate the mqtt transmission of their state of defined ESP-pins|
+|Select connected Pin to read Relay 1| connect Relay-1 Pin of your inverter to this defined ESP Pin|    
+|Select connected Pin to read Relay 2| connect Relay-2 Pin of your inverter to this defined ESP Pin|
+|Enable OpenWB Compatibility| If enabled, all activated items with a configured openWB mqtt topic ([register configuration](configuration-register)) will send out too|
+|Enable Dataframe CRC Check| calculate the CRC of received Inverter answer and compare this with the delivered CRC of your Inverter answer to make sure, all registers are transmitted correctly to ESP|
+|Enable Dataframe Length Check| count the registers of received Inverter answer and compare this with the delivered length of your Inverter answer to make sure, all registers are transmitted to ESP|
+|Enable Set Commands over MQTT (security issue)|enable this to listen for set commands over mqtt (not yet tested)|

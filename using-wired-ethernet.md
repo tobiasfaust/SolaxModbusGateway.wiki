@@ -1,4 +1,5 @@
-The ESP32-ETH01 board don´t offer a usb connection for an easily programming. You need a FTDI programmer to flash the ESP over serial. 
+The ESP32-ETH01 board don´t offer a usb connection for an easily programming. You need a FTDI programmer to flash the ESP over serial.
+<br>
 [[images/WT32-ETH01_Programmer.png]]
 [[images/WT32-ETH01_Programmer-Connection.png]]
 Source: https://sebastianlang.net/arduino/wt32-eth01-mit-arduino/

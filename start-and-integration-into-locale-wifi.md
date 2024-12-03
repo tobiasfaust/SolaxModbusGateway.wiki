@@ -1,11 +1,26 @@
-After flashing the firmware (see chapter 5), ESP32 starts in Accesspoint mode with Accesspoint name "Solax". Please do not be alarmed if AP mode is not activated immediately. It can take up to 5 minutes until a missing WIFI is detected and the AP mode is started.
- 
+ Start this Gateway in a few steps in less than 3 minutes.
 
-Connect to that AP with password **MbMQTTGtw**. The Login Screen of ESP32 is accessable with http://192.168.4.1. Please select your WLAN there.  
-Please check reference to WIFIManager (https://github.com/tzapu/WiFiManager) too.
+ **Attention:** *In case you update a still running Gateway, please save your settings at "files" section before.*
 
-[[images/wifimanager.png]]
+ * Visit the Installer webpage: https://tobiasfaust.github.io/SolaxModbusGateway/
 
-After successful connect to your WLAN, please check the ESP IP in your local WLAN Router and call it in your Webbrowser. 
+ [[images/web-installer_1.png]]
+
+ * Plug in your ESP to a USB port. 
+ * The latest available version is preselected. Please select another version if you want.
+ * Select your preferred variant. Choose default "Standard" variant. (look [here](contributed-firmware-architectures) for available variants)
+ * "Installer" Button appears, click on it
+ * select the correct COM Port 
+
+ [[images/web-installer_2.png]]
+
+ * click on install button
+ * in case installer waits at preparing stage, push and hold the "boot" button on ESP until "erasing" appears
+ * wait until installation is finished
+
+ [[images/web-installer_final.png]]
+
+ * select entering WiFi credentials page and choose your home WLAN Accesspoint.
+ * click on "visit device" button to call ESP Web-UI 
 
 [[images/Solax_Status.png]]

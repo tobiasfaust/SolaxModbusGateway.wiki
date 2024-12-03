@@ -1,4 +1,4 @@
-following steps are neccessary to build firmware manually
+following steps are neccessary to build firmware locally
 
 prerequirements:
 * install Visual Studio Code (vsc)

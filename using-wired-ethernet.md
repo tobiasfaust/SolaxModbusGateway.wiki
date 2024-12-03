@@ -10,3 +10,9 @@ The following table shows the possible ETH Boards that you can use and their int
 |Board|internal used pins|
 |:---:|---:|
 |ESP32-ETH01|16,18,23|
+
+
+Continue with standard [web-installer](start-and-integration-into-locale-wifi) method.
+
+**Attention:** You need WiFi Connectivity for initial configuration. So please dont ignore WiFi Settings.
+After selecting LAN connectivity  at [basis config](configuration-basis) and an reboot, ESP is only via LAN accessible.

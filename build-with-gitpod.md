@@ -1,3 +1,9 @@
+**This section is only relevant if you want to upload a self-compiled firmware with your own changes.**
+
+If you haven´t any firmware changes to test, please use the standard web-installer with precompiled firmwares.
+
+---
+
 The easiest way to build the sketch is via gitpod. Just download the gitpod extension for your Browser from gitpod homepage:
 
 https://www.gitpod.io/docs/configure/user-settings/browser-extension
@@ -8,8 +14,8 @@ After that, you will see a new button on this repository page:
 
 Just click on it. Repository will autmatically download, libraries installed and after compilation you will find the firmware.bin under path .pio
 
-If you need a recompilation, maybe you have been changing code, please type in the command 
-`platformio run`
+If you need a recompilation, maybe you have changed code, please type in the command 
+`platformio run` and `platformio run --target buildfs`
 
 [[images/gitpod_firmware_path.png]]
 

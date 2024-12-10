@@ -20,7 +20,7 @@ you can use vscode with platformio or as the simplest way [gitpod](build-with-gi
 1. replace data in "config" section with your Request-Hex-Strings (see above) and the other parameters in the config section 
 1. your can leave some data items in "data" section as template
 1. verify the whole json at [jsonlint.com](https://www.jsonlint.com)
-1. upload the new file at "handlefiles" page, reboot once, select the new inverter at "modbu" page and monitor serial output. Please don´t forget to switch debugmode at least to 4
+1. upload the new file (or update an existing one) at "Files" page, reboot once, select the new inverter at "Modbus Config" page and monitor serial output. Please don´t forget to switch debugmode at least to 4
 
 [[images/Solax_RawData.png]]
 

@@ -1,6 +1,6 @@
  Start this Gateway in a few steps in less than 3 minutes.
 
- **Attention:** *In case you update a still running Gateway, please save your settings at "files" section before.*
+ **Attention:** *In case you update a still running Gateway, please save your settings at "Files" section before.*
 
  * Visit the Installer webpage: https://tobiasfaust.github.io/SolaxModbusGateway/
 
@@ -11,6 +11,8 @@
  * Select your preferred variant. Choose default "Standard" variant. (look [here](contributed-firmware-architectures) for available variants)
  * "Installer" Button appears, click on it
  * select the correct COM Port 
+
+**Hint:** The correct ESP type is automatically detected. It supports the following ESP: [`ESP8266`, `ESP32`, `ESP32-S2`, `ESP32-S3`, `ESP32-C3`]
 
  [[images/web-installer_2.png]]
 

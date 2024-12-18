@@ -1,6 +1,8 @@
  Start this Gateway in a few steps in less than 3 minutes.
 
  **Attention:** *In case you update a still running Gateway, please save your settings at "Files" section before.*
+<br>
+$${\color{red}In\ case\ you\ see\ an\ error\ message,\ please\ use\ another\ browser.\ Only\ Edge,\ Opera\ and\ Crome\ are\ supported.}$$
 
  * Visit the Installer webpage: https://tobiasfaust.github.io/SolaxModbusGateway/
 

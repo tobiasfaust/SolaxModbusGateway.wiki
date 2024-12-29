@@ -27,8 +27,10 @@ to:
     -D WIFIPASSWORD=\"MyPassword\"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
 </pre>
 
-If you need a recompilation or you have been changed your WiFi Credentials, please type in the command 
-`platformio run` and `platformio run --target buildfs`
+If you need a recompilation or you have been changed your WiFi Credentials, please type in the commands:
+ 
+* `platformio run` to compile the firmwares
+* `platformio run --target buildfs` to build the littlefs.bin
 
 [[images/gitpod_firmware_path.png]]
 

@@ -1,6 +1,7 @@
-**This section is only relevant if you want to upload a self-compiled firmware with your own changes.**
-
-If you haven´t any firmware changes to test, please use the standard web-installer with precompiled firmwares.
+> [!CAUTION]
+>**This section is only relevant if you want to upload a self-compiled firmware with your own changes.**
+>
+>If you haven´t any firmware changes to test, please use the standard web-installer with precompiled firmwares.
 
 ---
 
@@ -14,18 +15,19 @@ After that, you will see a new button on this repository page:
 
 Just click on it. Repository will autmatically download, libraries installed and after compilation you will find the firmware.bin under path .pio
 
-**Attention**: if your Board isn´t supported by web-installer and you are not able to setup WiFi crendentials via web-installer, please adjust your credentials in **platformio.ini** file at *build_flags*:
-
-Adjust:
-<pre>
-;    -D WIFISSID=\"gast\"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
-;    -D WIFIPASSWORD=\"12345678\"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
-</pre>
-to:
-<pre>
-    -D WIFISSID=\"MySSID\"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
-    -D WIFIPASSWORD=\"MyPassword\"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
-</pre>
+> [!TIP]
+> if your Board isn´t supported by web-installer and you are not able to setup WiFi crendentials via web-installer, please adjust your credentials in **platformio.ini** file at *build_flags*:
+>
+>Adjust:
+>```
+>;    -D WIFISSID=\"gast\"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+>;    -D WIFIPASSWORD=\"12345678\"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+>```
+>to:
+>```
+>    -D WIFISSID=\"MySSID\"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+>    -D WIFIPASSWORD=\"MyPassword\"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+>```
 
 If you need a recompilation or you have been changed your WiFi Credentials, please type in the commands:
  

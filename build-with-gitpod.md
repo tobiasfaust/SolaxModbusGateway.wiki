@@ -14,7 +14,20 @@ After that, you will see a new button on this repository page:
 
 Just click on it. Repository will autmatically download, libraries installed and after compilation you will find the firmware.bin under path .pio
 
-If you need a recompilation, maybe you have changed code, please type in the command 
+**Attention**: if your Board isn´t supported by web-installer and you are not able to setup WiFi crendentials via web-installer, please adjust your credentials in **platformio.ini** file at *build_flags*:
+
+Adjust:
+<pre>
+;    -D WIFISSID "gast"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+;    -D WIFIPASSWORD "12345678"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+</pre>
+to:
+<pre>
+    -D WIFISSID "MySSID"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+    -D WIFIPASSWORD "MyPassword"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+</pre>
+
+If you need a recompilation or you have been changed your WiFi Credentials, please type in the command 
 `platformio run` and `platformio run --target buildfs`
 
 [[images/gitpod_firmware_path.png]]

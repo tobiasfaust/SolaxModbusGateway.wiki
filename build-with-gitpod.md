@@ -18,13 +18,13 @@ Just click on it. Repository will autmatically download, libraries installed and
 
 Adjust:
 <pre>
-;    -D WIFISSID "gast"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
-;    -D WIFIPASSWORD "12345678"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+;    -D WIFISSID="gast"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+;    -D WIFIPASSWORD="12345678"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
 </pre>
 to:
 <pre>
-    -D WIFISSID "MySSID"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
-    -D WIFIPASSWORD "MyPassword"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+    -D WIFISSID="MySSID"             ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
+    -D WIFIPASSWORD="MyPassword"     ; use fixed WiFi credentials if Improv-WiFi-Library isn´t supported by your board
 </pre>
 
 If you need a recompilation or you have been changed your WiFi Credentials, please type in the command 

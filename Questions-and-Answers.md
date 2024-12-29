@@ -35,3 +35,9 @@ please disable CRC- and length Check option at modbus page for testing purposes.
 
 ### my ESP ModbusGateway disappear randomly and it is not accessible over wifi
 it is not a normal behaviour. For logging purposes please use a transparent bridge to make available the serial output via wifi (https://github.com/jeelabs/esp-link). Using the webserial version of this ModbusGateway wont help if wifi is lost ;), please checkout [advanced logging](advanced-logging)
+
+### my ESP Board isn´t supported by web-installer, WiFi-credentials cannot setup
+You have to flash your ESP board manually. Please follow the [gitpod wiki page](build-with-gitpod). Please red carefully the subchapter of adjusting WiFi credentials in **platformio.ini**
+
+### How can i seup WiFi credentials
+please follow this [wiki article](start-and-integration-into-locale-wifi). You have to use the web-installer to setup your WiFi credentials.

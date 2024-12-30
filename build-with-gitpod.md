@@ -43,6 +43,9 @@ Just download the needed files, please select your used ESP Architecture:
 * littlefs.bin
 
 ## Upload firmware to your ESP32
+> [!TIP]
+Instead of using the ESP32 flash tool, you can try to use the [Adafruit WebFlasher Tool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/)
+
 **Attention:** up from version 3.2.0, filesystem image (littlefs.bin) has also to be flashed!
 
 Download the ESP32 Flash download tools from Espressif official website and extract it.

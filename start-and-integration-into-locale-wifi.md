@@ -1,10 +1,12 @@
  Start this Gateway in a few steps in less than 3 minutes.
 
- **Attention:** *In case you update a still running Gateway, please save your settings at "Files" section before.*
-<br>
-$${\color{red}If\ you\ see\ an\ error\ message,\ please\ use\ another\ browser.\ Only\ Edge,\ Opera\ and\ Crome\ are\ supported.}$$
+ > [!WARNING]
+>In case you update a still running Gateway, please save your settings at "Files" section before.
+><br>
+>$${\color{red}If\ you\ see\ an\ error\ message,\ please\ use\ another\ browser.\ Only\ Edge,\ Opera\ and\ Crome\ are\ supported.}$$
 
-If you only want to set up Wi-Fi credentials, please click the Install button anyway. The selection box then appears with the available options.
+> [!TIP]
+>If you only want to set up Wi-Fi credentials, please click the Install button anyway. The selection box then appears with the available options.
 
  * Visit the Installer webpage: https://tobiasfaust.github.io/SolaxModbusGateway/
 

@@ -36,14 +36,9 @@ An ESP8266 is actually not sufficient, because Modbus communication works fail-f
 Please check also the wiki page, [how to wire the circuit](wiring-the-circuit).
 
 ### How to start
-It´s recommend to start with one example to check wiring works correctly. The example request the inverter SN and if wiring is correct, the inverter will answer with his number.
+It's the easiest way you've ever heard: Just go to the [Web-Installer](https://tobiasfaust.github.io/SolaxModbusGateway/) and follow the [Wiki documentation](https://github.com/tobiasfaust/SolaxModbusGateway/wiki/start-and-integration-into-locale-wifi)
 
-<code>
-request: 01 03 00 00 00 07 08 04
-
-Response: 01 03 .....
-</code>
-
+After that your Device is ready and looks like this:
 
 [[images/Solax_Status.png]]
 

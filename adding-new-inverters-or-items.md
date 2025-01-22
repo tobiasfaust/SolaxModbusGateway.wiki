@@ -3,22 +3,39 @@
 The best way is, if you get some responsedata  with one of the existing Invertertypes (Solax-X1 or Growatt-SPH or something else). Its not important to get correct items, its important to get a positive response with any data.  
 If this way was successful, please jump to chapter "find out live data". Otherwise please continue with next chapter.
 
-## find out configuration and Request data
-
-1. load test sketch "test_RS485_Solax_ESP32.ino in Arduino IDE
-1. Study your inverter modbus protocoll documentation carfully
-   1. find out the first right "RequestLiveData" Request hex string without CRC at the end
-   1. replace Hex String in the Sketch at "byte request[] =" with yours
-1. flash the sketch on your ESP
-1. now you should get back a sucessfully answer with a long hex string
-
-
 ## preparing for a new unknown inverter
 you can use vscode with platformio or as the simplest way [gitpod](build-with-gitpod)
 
-1. create a new json file locally, maybe use "Solax-X1.json" as template (page "handlefiles")
-1. replace data in "config" section with your Request-Hex-Strings (see above) and the other parameters in the config section 
-1. your can leave some data items in "data" section as template
+Create a new json file locally, based on following template:
+<pre>
+{
+  "Demo-Inverter": {
+      "config": {
+        "author": "YourName",
+          "RequestLiveData": [[ "#ClientID", "0x04", "0x00", "0x00", "0x00", "0x77" ]],
+          "RequestIdData": [[ "#ClientID", "0x03", "0x00", "0x00", "0x00", "0x14" ]],
+          "ClientIdPos": 0,
+          "LiveDataErrorPos": 1,
+          "LiveDataErrorCode": "0x84",
+          "IdDataErrorPos": 1,
+          "IdDataErrorCode": "0x83"
+      },
+      "data": {
+          "livedata": [
+              {
+                  "position": [ 3, 4 ],
+                  "name": "GridVoltage",
+                  "realname": "Grid Voltage",
+                  "datatype": "float",
+                  "factor": 0.1,
+                  "unit": "V"
+              }
+          ]
+      }
+  }
+}
+</pre>
+1. replace data in "config" section with your Request-Hex-Strings (based on your modbus API documentation) and the other parameters in the config section 
 1. verify the whole json at [jsonlint.com](https://www.jsonlint.com)
 1. upload the new file (or update an existing one) at "Files" page, reboot once, select the new inverter at "Modbus Config" page and monitor serial output. Please don´t forget to switch debugmode at least to 4
 

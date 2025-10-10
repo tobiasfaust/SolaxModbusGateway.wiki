@@ -52,7 +52,7 @@ multiple inverter configs are supported in one file.
 |valueAdd | -100 | O | to add or sub a static value, (value * \<factor\>) + \<valueAdd\> |
 |unit| kWh| O |only for showing in webgui|
 |mapping| <pre>[[0,"WaitMode"],[1,"NormalMode"],[3,"FaultMode"]]</pre> |O|a mapping to exchange a specific value with a static string (see chapter **mapping tables**) |
-|setbatw| O | send out the value twice with this additional topic. Please see chapter **openWB Topics** (-> page [Item Config](configuration-modbusitems))|
+|openwbtopic| O | send out the value twice with this additional topic. Please see chapter **openWB Topics** (-> page [Item Config](configuration-modbusitems))|
 
 ### mapping tables
 the mapping table define a matching of a plain non-readable value to a readable string. 
